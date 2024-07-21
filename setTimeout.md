@@ -1,0 +1,1 @@
+`setTimeout(function){code},time`
