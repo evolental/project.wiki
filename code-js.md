@@ -38,6 +38,7 @@
 ***
 
 ### DOMContentLoaded
+> فقط html لود میشه 
 
 
 
