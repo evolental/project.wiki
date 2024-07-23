@@ -8,8 +8,14 @@
 > `setTimeout(function){code},time`
 
 ***
+# on
+## click
 
-# ContextMenu
+## load
+## keydown
+## keypress
+## keyup
+## ContextMenu
 > برای دستور کلیک راست روی صفحه
 
 ***
