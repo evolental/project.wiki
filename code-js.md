@@ -8,16 +8,16 @@
 > `setTimeout(function){code},time`
 
 ***
-# on
-### وقتی میخایم واکنشی  در صفحه رخ بده
-## click
+## on
+ وقتی میخایم واکنشی  در صفحه رخ بده
+### click
 
-## load
-### زمانی که کامل صفحه لود میشه
-## keydown
-## keypress
-## keyup
-## ContextMenu
+### load
+ زمانی که کامل صفحه لود میشه
+### keydown
+### keypress
+### keyup
+### ContextMenu
 > برای دستور کلیک راست روی صفحه
 
 ***
