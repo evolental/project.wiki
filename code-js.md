@@ -1,44 +1,47 @@
-# trim 
+##  trim 
 برای حذف  فاصله ها 
 > `let new = "".trim`
 
 ***
 
-# setTimeout
+## setTimeout
 > `setTimeout(function){code},time`
 
 ***
-## on
+# on
  وقتی میخایم واکنشی  در صفحه رخ بده
-### click
+### mousemove
+> زمانی که موس روی  شکل حرکت میکند
+
+### click()
 
 
 
 
-### load
+### load()
  زمانی که کامل صفحه لود میشه
 برای ست کردن بر روی بادی از window استفاده  میشه
 
 
 
-### keydown
+### keydown()
 
 
 
-### keypress
+### keypress()
 
 
 
-### keyup
+### keyup()
 
 
 
-### ContextMenu
+### ContextMenu()
 > برای دستور کلیک راست روی صفحه
 
 
 
-### DOMContentLoaded
+### DOMContentLoaded()
 > فقط html لود میشه 
 
 ***
@@ -67,9 +70,14 @@
 > انجام کاری بعد از گذشت مدتی
 `setInterval(function () {element.innerHTML += "Hello"}, 1000)`
 
+***
 
 
 
 
 
 
+
+# event
+## addEventListener
+## removeEventListener
