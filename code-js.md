@@ -41,5 +41,8 @@
 ### DOMContentLoaded
 > فقط html لود میشه 
 
+## classList
+
+
 
 
