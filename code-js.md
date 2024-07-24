@@ -12,36 +12,52 @@
  وقتی میخایم واکنشی  در صفحه رخ بده
 ### click
 
-***
+
 
 
 ### load
  زمانی که کامل صفحه لود میشه
 برای ست کردن بر روی بادی از window استفاده  میشه
 
-***
+
 
 ### keydown
 
-***
+
 
 ### keypress
 
-***
+
 
 ### keyup
 
-***
+
 
 ### ContextMenu
 > برای دستور کلیک راست روی صفحه
 
-***
+
 
 ### DOMContentLoaded
 > فقط html لود میشه 
 
+***
+
+
 ## classList
+> وقتی میخایم کلاسی به حذف یا اضافه کنیم
+### add
+> کلسی اضافه میکنه 
+`const list = document.getElementById("myDIV").classList;`
+### remove
+> کلسی حذف میکنه
+`document.getElementById("myDIV").classList.remove("myStyle");`
+### Toggle 
+> میتونه کلسی اضافه و اگر وج.ئ دارد حذف کنه
+`document.getElementById("myDIV").classList.toggle("myStyle");`
+## className
+
+
 
 
 
