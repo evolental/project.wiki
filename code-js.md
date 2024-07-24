@@ -62,6 +62,12 @@
 > برای اضافه کردن یک کلس 
 دریافت اسم کلس استفاده میشه
 
+***
+## setInterval() 
+> انجام کاری بعد از گذشت مدتی
+`setInterval(function () {element.innerHTML += "Hello"}, 1000)`
+
+
 
 
 
