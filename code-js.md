@@ -55,6 +55,9 @@
 ### Toggle 
 > میتونه کلسی اضافه و اگر وج.ئ دارد حذف کنه
 `document.getElementById("myDIV").classList.toggle("myStyle");`
+
+***
+
 ## className
 
 
