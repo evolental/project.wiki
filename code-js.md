@@ -86,3 +86,17 @@ inlength.addEventListener("keyup",function(){ console.log(i++);}) /// 1
 # event
 ## addEventListener
 ## removeEventListener
+
+***
+# parent
+## parentElement
+## parentNode
+## nextElementSibling
+## nextSibling
+## previousElementSibling
+## previousSibling
+## childElementCount
+## lastChild
+## lastElementChild
+## firstChild
+## firstElementChild
