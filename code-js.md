@@ -25,8 +25,10 @@
 
 
 ### keydown()
-
-
+> این ایونت یک نوبت بعد تر استفاده میشود 
+inlength.addEventListener("keydown",function(){ console.log(i++);}) /// 0
+inlength.addEventListener("keyup",function(){ console.log(i++);}) /// 1
+ 
 
 ### keypress()
 
