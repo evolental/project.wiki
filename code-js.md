@@ -100,3 +100,6 @@ inlength.addEventListener("keyup",function(){ console.log(i++);}) /// 1
 ## lastElementChild
 ## firstChild
 ## firstElementChild
+# for
+## forEach
+> array.forEach(function(){})
