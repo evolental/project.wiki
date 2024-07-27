@@ -103,3 +103,14 @@ inlength.addEventListener("keyup",function(){ console.log(i++);}) /// 1
 # for
 ## forEach
 > array.forEach(function(){})
+
+***
+
+# aooend 
+> اضافه کردن متغیریبه متغیر دیگر
+`let div = document.createElement("div");
+let p = document.createElement("p");
+div.append(p);
+
+console.log(div.childNodes); // NodeList [ <p> ]
+`
