@@ -60,10 +60,10 @@ inlength.addEventListener("keyup",function(){ console.log(i++);}) /// 1
 > وقتی میخایم کلاسی به حذف یا اضافه کنیم
 ### add
 > کلسی اضافه میکنه 
-`const list = document.getElementById("myDIV").classList;`
+`(let).classlist.add("nameclass")`
 ### remove
 > کلسی حذف میکنه
-`document.getElementById("myDIV").classList.remove("myStyle");`
+`(let).classList.remove("myStyle");`
 ### Toggle 
 > میتونه کلسی اضافه و اگر وج.ئ دارد حذف کنه
 `document.getElementById("myDIV").classList.toggle("myStyle");`
